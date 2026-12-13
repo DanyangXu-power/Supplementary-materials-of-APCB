@@ -72,16 +72,13 @@ The sampling parameters are summarized below.
 
 The coverage rate of an aggregation model is estimated as
 
-$$
-\widehat{\mathrm{CR}}
-=
-\frac{1}{N_s}
-\sum_{i=1}^{N_s}
-\mathbb{I}
-\left\{
-\boldsymbol{p}^{(i)}\in\widehat{\Omega}
-\right\},
-$$
+```math
+\widehat{\mathrm{CR}} =
+\frac{1}{N_s}\sum_{i=1}^{N_s}
+\mathbb{I}\left\lbrace
+\boldsymbol{p}^{(i)} \in \widehat{\Omega}
+\right\rbrace
+```
 
 where $N_s$ denotes the number of retained samples, $\widehat{\Omega}$ denotes the approximated feasible region, and $\mathbb{I}\{\cdot\}$ is the indicator function.
 
